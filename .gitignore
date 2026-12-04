@@ -1,0 +1,32 @@
+# Local data and generated artifacts
+data/
+datasets/
+outputs/
+artifacts/
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.parquet
+*.csv
+*.zip
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+secrets.*
+
+# Python/Jupyter/editor/runtime files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
